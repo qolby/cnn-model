@@ -1,0 +1,9 @@
+crop_test_img/
+data/
+logs/
+models/
+raw_dataset/
+test_img/
+best_model_01_0.9841.h5
+best_model_03_0.9856.h5
+best_model_06_0.9870.h5
